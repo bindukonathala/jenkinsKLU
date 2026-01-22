@@ -4,6 +4,7 @@ pipeline {
     stages {
         stage('Build stage') {
             steps {
+                sh 'mvn clean install'
                 echo 'this is my build stage modified'
             }
         }
